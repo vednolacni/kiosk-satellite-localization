@@ -73,3 +73,9 @@ Faza 2 končana 2026-10-15: 3951/3951 sporočil v 198 datotekah, 187 zastavic (n
 - Preverjanje: check.py 6222 sporočil 0 težav; verify.py 0 napak, 39 opozoril (… proti ., okrajšave, imena); `catalog.py validate` izhod 0; `validate --base-ref dcc0aac… --head-ref HEAD`: `sl: new language; 0 missing; 0 source changes need review`; `pytest tests`: 118 uspešnih. Spremenjene glede na upstream/main: samo `translations/sl/*` (217 datotek).
 - Novi izrazi: glosar razdelka 19 in 20. Odprto za pregled uporabnika: zastavice N v `flags.tsv` in `sl-review.xlsx`.
 - 2026-12-21: `sl` (f98b100), `sl-notes` in `sl-review` (3688cc6) potisnjene; opis PR #1 posodobljen (6222 sporočil, 327 zastavic). `main` v forku previt na upstream/main `dcc0aac`; PR #1: 217 datotek, 28 commitov.
+
+## Faza 6: zunanji pregled (2026-12-21)
+- Vhod: `review/315f13aa-Kiosk_Satellite_predaja_SL.md` (629 popravkov A, 73 predlogov B) in `review/81da3d42-povzetek…md` (22 zapisov, 16 podvojenih, 6 dodanih med predloge).
+- Odločitve uporabnika: glosar razdelek 21 (G1 do G18); predlogi po priporočilih (49 sprejetih, 10 zavrnjenih; seznam v `review/odlocitve_data.json`); vseh 629 popravkov sprejetih.
+- Vneseno 696 sprememb + 32 globalnih (G1, G2, G3); `settingAllowMixedContentDescription` preoblikovan, ker »https://.« podre preverjanje URL-jev; FOV označen kot enak angleščini.
+- Commit `f69d796` na `sl`. check.py 0 težav, verify.py 0 napak, `catalog.py validate` izhod 0, base-ref: `sl: new language; 0 missing; 0 source changes need review`, pytest 118 uspešnih.

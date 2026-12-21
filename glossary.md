@@ -1013,3 +1013,27 @@ Katalog je zrasel s 3951 na 6222 sporočil (217 datotek). Spodnji izrazi veljajo
 | plugin views | pogledi vtičnikov | C09 | |
 | Time's up (časovnik) | Čas se je iztekel | C09 | |
 | Enrolling {name} / {name} is enrolled | Vpis glasu: {name} / Vpis končan: {name} | C09 | |
+
+---
+
+## 21. Odločitve po zunanjem pregledu (2026-12-21, potrdil uporabnik)
+
+| # | Tema | Odločitev |
+|---|---|---|
+| G1 | Hitri kontrolniki sredi stavka | **mala začetnica** (pravilo 4) |
+| G2 | uninstall pri vtičnikih | **Odstrani / odstranitev**; »Odmesti« samo za aplikacije Android |
+| G3 | screen light | **zaslonska osvetlitev** (povsod) |
+| G4 | poti po menijih | znak kot v izvirniku (> ali →) |
+| G6 | podatki/storitev na strežniku | **na strežniku**, izvor **s strežnika** |
+| G7 | visibility (pogoji prikaza elementa) | **Vidnost**; pri vremenu ostane »vidljivost« |
+| G8 | while the screen is off | **ko je zaslon izklopljen** |
+| G9 | recognition card | **kartica prepoznavanja** |
+| G10 | Face Recognition (Ground Control) | slovensko: **prepoznavanje obraza** |
+| G11 | kartica Pill | **Kapsula** |
+| G12 | cover | **senčilo** |
+| G13 | asset (paket vtičnika) | **datoteka paketa** |
+| G14 | borzni podatki | dolge oznake (Začetna cena, Najvišja cena, Tržna kapitalizacija) |
+| G15 | FOV / Alt | **FOV** / **Viš.** |
+| G16 | vloga Household | **Gospodinjstvo** |
+| G17 | todoOpenLabel | **neopravljeno** |
+| G18 | Upcoming (opravila) | **Prihajajoča opravila** |

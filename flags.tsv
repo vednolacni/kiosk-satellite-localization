@@ -230,7 +230,7 @@ settings_screen_audio_screen	screenAudioAlwaysOnHelp	drugo	ime nastavitve Androi
 settings_screensaver_celestial	celestialAzimuthShort	drugo	enako angleščini; ustaljena okrajšava za azimut
 settings_screensaver_celestial	celestialBeehiveCluster	negotovo	M44 (Praesepe) je v slovenščini znana kot »Jasli«; dobesedno »Čebelji panj« je manj običajno
 settings_screensaver_celestial	celestialCarinaNebula	negotovo	Carina = ozvezdje Gredelj; uveljavljena tudi »meglica Eta Carinae«
-settings_screensaver_celestial	celestialFovShort	negotovo	okrajšava za »vidno polje«; manj ustaljena kot FOV
+settings_screensaver_celestial	celestialFovShort	drugo	enako angleščini; FOV je v astronomskih aplikacijah ustaljena kratica (odločitev uporabnika po pregledu)
 settings_screensaver_celestial	celestialJupiter	drugo	enako angleščini; slovensko ime planeta je enako
 settings_screensaver_celestial	celestialMars	drugo	enako angleščini; slovensko ime planeta je enako
 settings_screensaver_celestial	celestialSaturn	drugo	enako angleščini; slovensko ime planeta je enako
