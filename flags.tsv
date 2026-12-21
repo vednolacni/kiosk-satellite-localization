@@ -1,14 +1,23 @@
 file	key	flag	note
+about_updates	aboutSystemManual	negotovo	system image = »sistemska slika«; izraz ni v glosarju
+about_updates	aboutSystemVersion	drugo	ROM ostane nespremenjen po navodilu; brez sklanjanja kratice (kot »naslov IP«)
 alarms	alarmsDefaultLabel	drugo	enako angleščini; »alarm« je izraz iz ure v Androidu
 alarms	alarmsDurationHours	drugo	enako angleščini; enota h je enaka
 alarms	alarmsDurationHoursMinutes	drugo	enako angleščini; enoti h in min sta enaki
 alarms	alarmsDurationMinutes	drugo	enako angleščini; enota min je enaka
 alarms	alarmsEaseHint	preoblikovano zaradi števila	»over {seconds} seconds« z okrajšano enoto
+alarms	alarmsKeepMusic	drugo	»after Stop« (gumb Ustavi) opisno: »po ustavitvi alarma«
 alarms	alarmsNextAt	drugo	{day} je po opisu Today, Tomorrow ali dan v tednu, torej »Danes« z veliko začetnico po dvopičju
 alarms	alarmsPhrase	drugo	glosar je predvidel »Besedna zveza«; »Besedilo« je naravnejše za polje z izgovorjenimi besedami
 alarms	alarmsSunriseHint	preoblikovano zaradi števila	»over {minutes} minutes« z okrajšano enoto
 alarms	alarmsVoiceHint	drugo	blueprint = »načrt« po slovenskem HA
 app_launcher_overlay	launcherOpenFailed	placeholder v sklonu	»aplikacije {name}«
+calendar	calendarMore	preoblikovano zaradi števila	»+{count} more« brez števnega samostalnika: »Še {count}«
+calendar	calendarOffline	placeholder v sklonu	»from {time}« (ura) preoblikovano v »posodobljeni ob {time}«
+calendar	calendarRepeatWeeklyOn	placeholder v sklonu	»ob {weekday}« bi zahtevalo mestnik množine (ob ponedeljkih); dvopičje ohrani imenovalnik
+calendar	calendarRepeatYearlyOn	placeholder v sklonu	{date} (npr. 19. oktober) ostane za dvopičjem v imenovalniku
+calendar	calendarUpNextFor	placeholder v sklonu	sklon nosi »osebo«; {name} ostane v imenovalniku
+calendar	calendarWidgetTodoToday	preoblikovano zaradi števila	»{count} to do today« → »Opravila za danes: {count}«
 camera_view_status	cameraViewerCannotDecode	placeholder v sklonu	»kodeka {codec}«
 camera_view_status	cameraViewerConnectionRetry	preoblikovano zaradi števila	okrajšana enota
 camera_view_status	cameraViewerHaRetry	preoblikovano zaradi števila	»Retrying in {seconds}s« z okrajšano enoto
@@ -18,6 +27,8 @@ camera_view_status	cameraViewerServerRetry	preoblikovano zaradi števila	okrajš
 camera_view_status	cameraViewerStartDelayedRetry	preoblikovano zaradi števila	okrajšana enota
 camera_view_status	cameraViewerTrying	placeholder v sklonu	»s protokolom {transport}«
 common	commonColorCyan	negotovo	»cian« je tiskarski izraz; alternativa »Sinja«
+dashboard_picker	dashboardPickerIngressGroup	negotovo	kot dashboardPickerIngressPage
+dashboard_picker	dashboardPickerIngressPage	negotovo	»ingress« (mehanizem HA za strani aplikacij v stranski vrstici) ostane nepreveden
 dashboard_picker	dashboardPickerPageCount	preoblikovano zaradi števila	»{count} pages«
 dashboard_picker	dashboardPickerSelected	preoblikovano zaradi števila	»{count} selected«
 dashboard_picker	dashboardPickerViewCount	preoblikovano zaradi števila	»{count} views«
@@ -33,14 +44,17 @@ fleet_profiles	fleetBlackScreens	negotovo	pomen v kontekstu profila ni jasen (mo
 fleet_profiles	fleetCountSettingsLeftOut	preoblikovano zaradi števila	»{count} settings left out«
 fleet_profiles	fleetDeleteName	placeholder v sklonu	»profil {name}«
 fleet_profiles	fleetSyncToName	negotovo	ni jasno, ali je {name} kiosk ali profil; dodan »s kioskom«
+fleet_status	fleetCouldNotInstallNameReason	negotovo	predpostavka, da je {name} vtičnik (sosednji niz »Plugins: {names}«)
 fleet_status	fleetCountDaysAgo	preoblikovano zaradi števila	»days« kot okrajšava d
 fleet_status	fleetCountHAgo	preoblikovano zaradi števila	
 fleet_status	fleetCountMinAgo	preoblikovano zaradi števila	
 fleet_status	fleetNameLeadsTheseSettingsAChangeHereIsReplaced	placeholder v sklonu	»Kiosk {name}«
 fleet_status	fleetNameStopsPushingSettingsHereEverythingStaysAsIt	placeholder v sklonu	»Kiosk {name}«, sedanjik namesto prihodnjika zaradi spola
+fleet_status	fleetReinstallNameOnThisKioskToSyncIt	negotovo	predpostavka, da je {name} vtičnik
 fleet_status	fleetSyncedTime	negotovo	{time} je verjetno relativni čas (»pravkar«, »pred 2 min«)
 fleet_status	fleetWithTheNames	negotovo	ni jasno, kaj vstavi {names} (morda »the dashboard« ali imena poverilnic)
 gesture_actions	gestureCameraShow	placeholder v sklonu	»pogled {name}«
+gesture_actions	gestureVoiceMute	negotovo	»unmute« opisno kot »prekliči utišanje«
 gesture_descriptions	gestureCall	placeholder v sklonu	»kiosk {value}«
 gesture_descriptions	gestureDescribeClaps	preoblikovano zaradi števila	
 gesture_descriptions	gestureDescribeCornerHold	preoblikovano zaradi števila	
@@ -51,6 +65,7 @@ gesture_descriptions	gestureDescribeFingerTap	preoblikovano zaradi števila
 gesture_descriptions	gestureDescribeFingers	preoblikovano zaradi števila	
 gesture_descriptions	gestureGoTo	placeholder v sklonu	»pogled {value}«
 gesture_hand_tester	gestureHandsCount	preoblikovano zaradi števila	»{count} hands in view«
+gesture_trigger_editor	gestureButtonDefaults	negotovo	imeni strojnih gumbov Action in Microphone opisno: »gumb za dejanje«, »gumb za mikrofon«
 intercom_calls	intercomAnnouncingMany	preoblikovano zaradi števila	»Announcing to {count} kiosks«
 intercom_calls	intercomAnswersIn	preoblikovano zaradi števila	»Answers in {seconds} s«; dodano »samodejni«, ker gre za odštevanje do samodejnega sprejema
 intercom_calls	intercomCallingName	placeholder v sklonu	»kioska {name}«
@@ -60,6 +75,21 @@ intercom_calls	intercomManyReady	preoblikovano zaradi števila	»{count} kiosks 
 intercom_calls	intercomMissedFrom	placeholder v sklonu	»s kioska {name}«
 intercom_calls	intercomRangFor	preoblikovano zaradi števila	»Rang for {seconds} seconds.«
 logs_general	logsEntries	preoblikovano zaradi števila	»{count} entries«
+music_library	libraryGroupName	drugo	enako angleščini; ime skupine sestavljata placeholder in znak +
+music_library	libraryHoursMinutes	drugo	enako angleščini; okrajšavi enot sta enaki
+music_library	libraryKindAlbum	drugo	enako angleščini; »album« je tudi slovenska beseda
+music_library	libraryMinutes	drugo	enako angleščini; okrajšava enote je enaka
+music_library	libraryMoveTo	drugo	dodano »zvočnik«, ker se naslov v slovenščini ne more končati s predlogom
+music_library	libraryNavigationRail	negotovo	»rail« opisno: »vrstica z ikonami«
+music_library	libraryRadio	drugo	enako angleščini; »radio« je tudi slovenska beseda
+music_library	librarySortAToZ	drugo	Z zamenjan z Ž (zadnja črka slovenske abecede)
+music_library	librarySortZToA	drugo	kot librarySortAToZ
+music_library	librarySourceHa	drugo	enako angleščini; ime izdelka
+music_library	librarySourceMa	drugo	enako angleščini; ime izdelka
+music_library	librarySourceSonos	drugo	enako angleščini; ime izdelka
+music_library	libraryTrackCount	preoblikovano zaradi števila	»{count} tracks« → »Skladbe: {count}«
+music_library	musicPickerAnyFavorite	negotovo	priljubljena je lahko skladba, album ali postaja, zato brez spola
+music_library	musicPickerPlaysOn	negotovo	»Plays on« kot naslov menija zvočnikov preoblikovano v samostalniško zvezo
 player_controls	mediaAudioHiRes	drugo	enako angleščini; ustaljena oznaka zvoka visoke ločljivosti (alternativa »Visoka ločljivost«)
 player_controls	mediaAudioSampleRate	drugo	enako angleščini; enota kHz je enaka
 player_controls	mediaStatusSource	drugo	»{status} - {source}«: vezaj kot pomišljaj zamenjan s piko na sredini, ki jo aplikacija že uporablja
@@ -71,6 +101,7 @@ plugins_general	pluginCheckForUpdatesForName	placeholder v sklonu	»vtičnika {n
 plugins_general	pluginEnableName	placeholder v sklonu	»vtičnik {name}«
 plugins_general	pluginUninstallName	placeholder v sklonu	»vtičnik {name}«
 plugins_general	pluginUninstallNameDetail	placeholder v sklonu	»vtičnik {name}«
+plugins_install	pluginCommunityPluginsHasNoPluginsYet	negotovo	ime imenika »Community Plugins« prevedeno opisno kot »imenik vtičnikov skupnosti« (tudi v ostalih sporočilih)
 plugins_package_errors	pluginErrorAssetPath	negotovo	asset (datoteka v paketu vtičnika) = »sredstvo«, kot pri mapi assets v Androidu
 plugins_repository_errors	pluginErrorGithubDigest	drugo	popravek iz B07: GitHub se po D1 ne sklanja
 plugins_validation_errors	pluginErrorInvalidField	placeholder v sklonu	»polje {field}«
@@ -79,6 +110,7 @@ remote_connection	remoteUpdatedHelp	preoblikovano zaradi števila	»in {seconds}
 remote_overview_attention	overviewOutdatedMany	preoblikovano zaradi števila	»{count} followers run another release«
 remote_overview_attention	overviewSyncWaiting	negotovo	{version} je lahko tudi »ta izdaja« (overviewThisRelease), zato dvopičje
 remote_overview_attention	overviewThisRelease	negotovo	verjetno se vstavi v overviewSyncWaiting kot {version}
+remote_overview_controls	overviewBatterySaverWarnBoth	drugo	»Wi-Fi lock / CPU wake lock are enabled« prevedeno kot omogočeni možnosti z imeni nastavitev v narekovajih (gre za sprostitev zaklepov, ne za držanje)
 remote_overview_health	overviewFilterDisabled	preoblikovano zaradi števila	»view uses {count} entities«
 remote_overview_health	overviewNativeUnavailable	placeholder v sklonu	»za mehanizem {engine}«
 remote_overview_health	overviewRunningMany	preoblikovano zaradi števila	»Running - {count} features«; vezaj zamenjan z oklepajem
@@ -87,6 +119,9 @@ remote_overview_health	overviewWatchingMany	preoblikovano zaradi števila	»Watc
 remote_overview_screen	overviewTaken	negotovo	{age} je verjetno relativni čas (»pravkar«, »pred 2 min«)
 screensaver_playback_notices	screensaverFolderEmpty	placeholder v sklonu	»v mapi {folder}«
 screensaver_playback_notices	screensaverFolderUnreadable	placeholder v sklonu	»mape {folder}«
+settings_app_launcher	settingLauncherDisplayTitle	negotovo	oznaka, ki ji sledi seznam zaslonov; »Open apps in this display« preoblikovano v samostalniško zvezo
+settings_calendar	settingCalendarFaceFocusDescription	negotovo	»lane« preveden kot »stolpec«; ni znano, ali so pasovi v pogledu Dan navpični
+settings_camera_general	cameraRotationUpsideDown	drugo	enako angleščini; kot v stopinjah
 settings_camera_snapshot	cameraDaysAgo	preoblikovano zaradi števila	
 settings_camera_snapshot	cameraHoursAgo	preoblikovano zaradi števila	
 settings_camera_snapshot	cameraMinutesAgo	preoblikovano zaradi števila	
@@ -96,15 +131,18 @@ settings_camera_streaming	cameraRejectedCount	preoblikovano zaradi števila	»{c
 settings_camera_streams_errors	cameraStreamsConnectFailed	placeholder v sklonu	»s strežnikom {server}«
 settings_camera_streams_imports	cameraStreamsImportCounts	preoblikovano zaradi števila	»{added} added, {missing} missing.«
 settings_camera_streams_playback	cameraStreamsSeconds	drugo	enako angleščini; enota s je enaka
+settings_camera_streams_sources	cameraStreamsManyUnusedCameras	preoblikovano zaradi števila	»{count} cameras are not in any view« preoblikovano v oznako z dvopičjem
 settings_camera_streams_views	cameraStreamsDeleteNamed	placeholder v sklonu	{name} je lahko strežnik, kamera ali pogled, zato v narekovajih brez samostalnika
 settings_camera_streams_views	cameraStreamsManyCameras	preoblikovano zaradi števila	»{count} Cameras«
 settings_camera_streams_views	cameraStreamsOneCamera	negotovo	predvidoma samo za {count} = 1
+settings_device_battery_saver	settingBatterySaverMulticastLockTitle	negotovo	»multicast« ostane kot tehnični izraz, po vzoru »Zaklep Wi-Fi«
 settings_device_configuration	deviceAppliedReload	preoblikovano zaradi števila	»Applied {count} settings.«
 settings_device_configuration	deviceAppliedSettings	preoblikovano zaradi števila	»Applied {count} settings.«
 settings_device_configuration	deviceRestoreStorageHelp	drugo	vezaj kot pomišljaj v izvirniku zamenjan s podpičjem
 settings_device_shizuku	deviceShizukuTestOk	negotovo	{access} je verjetno »root« ali »shell«, zato dvopičje
 settings_device_updates	deviceInstallingOn	placeholder v sklonu	»na kiosk {name}«
 settings_device_updates	deviceSendingTo	placeholder v sklonu	»na kiosk {name}«
+settings_device_updates	settingUpdateCheckIntervalTitle	negotovo	TM »Preveri posodobitve« je gumb; tu je oznaka izbire intervala (Vsakih 12 ur …), zato samostalnik
 settings_device_updates	updateDownloadStalled	preoblikovano zaradi števila	»for {seconds} seconds« z okrajšano enoto
 settings_device_updates	updateUploadSpace	preoblikovano zaradi števila	preoblikovano, da »MB« ne zahteva sklona po številu
 settings_esphome_bluetooth	esphomeOption80Dbm	drugo	enako angleščini; samo vrednost z enoto
@@ -115,7 +153,18 @@ settings_esphome_bluetooth_status	esphomeNearbyCount	preoblikovano zaradi števi
 settings_esphome_bluetooth_status	esphomeSecondsAgo	preoblikovano zaradi števila	
 settings_esphome_bluetooth_status	esphomeSlots	preoblikovano zaradi števila	»Up to {count} devices«
 settings_footer	settingsMadeBy	drugo	sedanjik namesto preteklika, da se glagol ne ujema s spolom avtorja
+settings_gestures	gestureGroundControlVisionMatch	drugo	enako angleščini; imeni Ground Control in Vision Match se ne prevajata
 settings_gestures	gestureHoldSeconds	drugo	enako angleščini; enota s je enaka
+settings_gestures	settingGesturesFaceWhoTitle	drugo	»Finger gestures for« preoblikovano v »Kdo lahko …«, ker možnosti (Kdor koli / Izbrane osebe) za »za« ne bi bile v pravem sklonu
+settings_ground_control	faceEnrollStart	drugo	TM »Zaženi« je za zagon storitev; gumb začne zajem obraza, zato »Začni«
+settings_ground_control	groundControlApproveHint	negotovo	ime strani »Kiosks« v aplikaciji Ground Control prevedeno kot »Kioski«; preveri, ali je aplikacija Ground Control lokalizirana
+settings_ground_control	groundControlTagVision	negotovo	opis zahteva, da »Face Recognition« ostane nespremenjeno, glosar pa ga prevaja (prepoznavanje obraza), naslov razdelka je preveden enako
+settings_ground_control	recognitionCardCalendarFocused	negotovo	koledar osebe je postavljen v ospredje; preveri skladnost s »Focus on who is at the kiosk« v koledarju
+settings_ground_control	settingGroundControlVoiceMatchTitle	drugo	enako angleščini; ime funkcije Voice Match se ne prevaja
+settings_ground_control	settingVisionMatchEnabledTitle	drugo	enako angleščini; ime funkcije Vision Match se ne prevaja
+settings_ground_control	settingVisionMatchFaceRecognitionDescriptionGroundControl	negotovo	»Face« je ime senzorja v sistemu Home Assistant, zato ostane angleško (kot Presence in Looking at the kiosk)
+settings_ground_control	settingVisionMatchPresenceSensorsDescription	drugo	imeni senzorjev ostaneta angleški (zahteva opisa), v narekovajih
+settings_ground_control	settingVisionMatchShowActionsTitle	negotovo	»face actions« = spremembe na kiosku zaradi prepoznanega obraza
 settings_home_assistant_hold	haHours	drugo	enako angleščini; enota h je enaka
 settings_home_assistant_hold	haHoursMinutes	drugo	enako angleščini; enoti sta enaki
 settings_home_assistant_hold	haMinutes	drugo	enako angleščini; enota min je enaka
@@ -124,17 +173,77 @@ settings_home_assistant_optimizations	haThreshold	preoblikovano zaradi števila	
 settings_home_assistant_optimizations	haWatching	preoblikovano zaradi števila	»Watching {count} entities on this view.«
 settings_home_assistant_optimizations	settingDisableSuspendDescription	drugo	[D13] ime nastavitve v HA (»Suspend background connections«) prevedeno; preveri ime v slovenskem HA
 settings_home_assistant_setup	settingHaTokenDescription	drugo	[D13] pot v HA prevedena (Profile → Security)
-settings_media_player_general	mediaLocalOffline	placeholder v sklonu	»predvajalnik {player}«
+settings_intercom_talk	intercomVideoSection	drugo	enako angleščini; »video« je tudi slovenska beseda
+settings_intercom_talk	settingIntercomHangupVoiceTitle	negotovo	»Hang up call by saying« + izbrana možnost; preoblikovano, da se ujema z možnostmi (Beseda za ustavitev …)
+settings_kiosk_general	kioskGroundControlVisionMatch	drugo	enako angleščini; imeni Ground Control in Vision Match se ne prevajata
+settings_kiosk_general	settingKioskFaceSkipPinTitle	drugo	»Skip the PIN for« preoblikovano v »Kdo lahko …«, ker možnosti (Nihče / Izbrane osebe) za »za« ne bi bile v pravem sklonu
+settings_leds	settingLedIdleStyleOptionLava	drugo	enako angleščini; »lava« je tudi slovenska beseda
+settings_leds	settingLedIdleStyleOptionNeon	drugo	enako angleščini; »neon« je tudi slovenska beseda
+settings_leds	settingLedIdleStyleOptionOcean	drugo	enako angleščini; »ocean« je tudi slovenska beseda
+settings_leds	settingLedIdleStyleOptionSweep	negotovo	»Sweep« (svetloba preleti lučke); ni ustaljenega izraza
+settings_leds	settingLedVoiceLightColorDescription	negotovo	izvirnik je fragment (»Under an arc …«); dodano »Barva« za razumljivost
+settings_lockdown_general	settingLockdownFaceDisableDescription	negotovo	imeni možnosti »Izbrane osebe« in »Nihče« morata ustrezati prevodu možnosti (kioskFaceSkipPin*, serija C03)
 settings_media_player_music_assistant	mediaUnreachable	placeholder v sklonu	»Gostitelj {host}«
 settings_media_player_music_assistant	settingSendspinMaTokenDescription	drugo	pot v vmesniku Music Assistant (Settings, Users) prevedena kot pri D13
+settings_media_player_sendspin	mediaSendspinPairingTokenHint	drugo	ime ukaza v vmesniku Music Assistant (Reconfigure Player) prevedeno kot pri D13
+settings_media_player_sendspin	mediaSendspinPairingTokenStored	drugo	ime ukaza v vmesniku Music Assistant (Reconfigure Player) prevedeno kot pri D13
 settings_menu	settingsGroupKiosk	drugo	enako angleščini; »kiosk« je tudi slovenska beseda
 settings_menu	settingsMenuMediaPlayerSummary	drugo	enako angleščini; samo imena izdelkov
+settings_navigation	compassHomeDashboard	drugo	enako angleščini; ime izdelka
+settings_navigation	nativeDashboardsCalendarAgenda	negotovo	agenda = razpored (kot v koledarjih); dnevi navzdol z dogodki
+settings_navigation	nativeDashboardsCodeMissingKey	placeholder v sklonu	{keys} je lahko več ključev, ločenih s poševnico (zadošča eden); dvopičje se izogne sklanjanju
+settings_navigation	nativeDashboardsConditionKiosk	drugo	enako angleščini; »kiosk« je tudi slovenski izraz
+settings_navigation	nativeDashboardsCoverOpenClose	negotovo	cover = senčilo (tudi garažna vrata); preveri izraz v slovenskem HA
+settings_navigation	nativeDashboardsDock	negotovo	dock = zasidrana vrstica (pas kartic ob robu zaslona); nov izraz, glej C05.terms.md
+settings_navigation	nativeDashboardsEnergyGrid	drugo	električno omrežje, ne mreža postavitve (TM »Mreža« ne velja)
+settings_navigation	nativeDashboardsEnergySourceEnergy	negotovo	stran »Energija« v HA; preveri ime strani v slovenskem HA
+settings_navigation	nativeDashboardsFeatureAlarmModes	drugo	varnostni alarm (alarm panel), ne budilka, zato ne »Načini alarma«
+settings_navigation	nativeDashboardsGlance	negotovo	kartica Glance v HA; »Pregled« je že Overview, »Na prvi pogled« je At a Glance
+settings_navigation	nativeDashboardsGoTo	drugo	oznaka polja (kam vodi dotik); »Pojdi na« bi bilo videti kot gumb
+settings_navigation	nativeDashboardsGraphSoftBounds	negotovo	razširi lestvico prek Min/Max, ko odčitek pade zunaj; dobesedno »raztegni«
+settings_navigation	nativeDashboardsHvacModes	negotovo	kratica HVAC ostane kot v HA; alternativa »Načini klimatske naprave«
+settings_navigation	nativeDashboardsMarkdown	drugo	enako angleščini; ime jezika Markdown se ne prevaja
+settings_navigation	nativeDashboardsNavigate	negotovo	dejanje HA »Navigate« (odpre pogled ali povezavo)
+settings_navigation	nativeDashboardsPill	negotovo	»značka« (D16) je že zasedena za kartico Badges, zato kapsula
+settings_navigation	nativeDashboardsPointValue	negotovo	»Each point shows« preoblikovano v oznako, da se možnosti (Najvišja, Najnižja, Prva, Zadnja) ujemajo v spolu
+settings_navigation	nativeDashboardsReplaceText	negotovo	dock = zasidrana vrstica (nov izraz, uskladiti s C05/C06)
+settings_navigation	nativeDashboardsShortNamesHint	negotovo	primer imena po vzorcu Home Assistant (ime naprave + ime entitete), zato »Zamrzovalnik Moč« in ne »Moč zamrzovalnika«
+settings_navigation	nativeDashboardsStatisticChange	drugo	samostalnik (izbira statistike), ne glagol »Spremeni« iz TM
+settings_navigation	nativeDashboardsTile	negotovo	ime kartice Tile v HA; preveri slovenski HA
+settings_navigation	nativeDashboardsTimerHours	drugo	enako angleščini; okrajšana enota h ne zahteva sklona
+settings_navigation	nativeDashboardsTimerMinutes	drugo	enako angleščini; okrajšana enota min ne zahteva sklona
+settings_navigation	nativeDashboardsViewport	negotovo	stoji pred »: Ta kiosk« oz. »: Echo Show 5«
+settings_navigation	navigationCompass	drugo	enako angleščini; ime funkcije (glosar 19)
+settings_navigation	settingsGroupKioskSatellite	drugo	enako angleščini; ime izdelka
+settings_navigation	settingsMenuGroundControl	drugo	enako angleščini; ime izdelka (glosar 19)
 settings_screen_audio_adaptive_brightness	screenAudioCurveHint	negotovo	»the Screen light« je entiteta luči kioska v HA; prevedeno opisno kot »luč zaslona«
 settings_screen_audio_adaptive_brightness	screenAudioLux	drugo	enako angleščini; enota lx je enaka
+settings_screen_audio_adaptive_volume	screenAudioDbfs	drugo	enako angleščini; dBFS je enota
+settings_screen_audio_equalizer	settingEqualizerBand1Title	drugo	enako angleščini; frekvenca z enoto
+settings_screen_audio_equalizer	settingEqualizerBand2Title	drugo	enako angleščini; frekvenca z enoto
+settings_screen_audio_equalizer	settingEqualizerBand3Title	drugo	enako angleščini; frekvenca z enoto
+settings_screen_audio_equalizer	settingEqualizerBand4Title	drugo	enako angleščini; frekvenca z enoto
+settings_screen_audio_equalizer	settingEqualizerBand5Title	drugo	enako angleščini; frekvenca z enoto
 settings_screen_audio_microphone	screenAudioStereo	drugo	enako angleščini; tehnična oznaka formata
 settings_screen_audio_microphone	settingMicGainDbDescription	negotovo	decimalna vejica »0,05«; preveri, kako preizkus prikaže raven (morda s piko)
 settings_screen_audio_screen	screenAudioAlwaysOnHelp	drugo	ime nastavitve Androida (»Always show time and info«) prevedeno; preveri ime v slovenskem Androidu
+settings_screensaver_celestial	celestialAzimuthShort	drugo	enako angleščini; ustaljena okrajšava za azimut
+settings_screensaver_celestial	celestialBeehiveCluster	negotovo	M44 (Praesepe) je v slovenščini znana kot »Jasli«; dobesedno »Čebelji panj« je manj običajno
+settings_screensaver_celestial	celestialCarinaNebula	negotovo	Carina = ozvezdje Gredelj; uveljavljena tudi »meglica Eta Carinae«
+settings_screensaver_celestial	celestialFovShort	negotovo	okrajšava za »vidno polje«; manj ustaljena kot FOV
+settings_screensaver_celestial	celestialJupiter	drugo	enako angleščini; slovensko ime planeta je enako
+settings_screensaver_celestial	celestialMars	drugo	enako angleščini; slovensko ime planeta je enako
+settings_screensaver_celestial	celestialSaturn	drugo	enako angleščini; slovensko ime planeta je enako
+settings_screensaver_celestial	celestialTucanae47	negotovo	slovensko ime ozvezdja Tukan v rodilniku, po vzoru »Omega Kentavra«
+settings_screensaver_celestial	screensaverCelestialLocationGps	drugo	enako angleščini; kratica GPS se ne prevaja
+settings_screensaver_celestial	settingScreensaverCelestialControlTimelapseTitle	negotovo	timelapse = pospešen čas (pospešeno vrtenje neba), ne časovni zamik posnetka
+settings_screensaver_celestial	settingScreensaverCelestialCoordinatesDescription	negotovo	decimalna pika ohranjena, ker je to oblika vnosa v polje
+settings_screensaver_celestial	settingScreensaverCelestialTerrainTitle	drugo	pokrajina ob obzorju, ne usmerjenost (TM »Ležeče« ne velja)
 settings_screensaver_clock	screensaverMaxCharacters	preoblikovano zaradi števila	»Use at most {count} characters«
+settings_screensaver_face_detection	screensaverFaceLightScreen	negotovo	screen light = zaslonska luč (zaslon kot mehka luč); uporabljeno tudi v naslednjih nastavitvah
+settings_screensaver_face_detection	screensaverGroundControlVisionMatch	drugo	enako angleščini; imeni Ground Control in Vision Match se ne prevajata
+settings_screensaver_face_detection	settingScreensaverFaceLightSourceTitle	negotovo	EN »Light«; možnosti »Zaslonska luč« / svetilka; TM »Svetla« (tema) tu ne ustreza
+settings_screensaver_face_detection	settingScreensaverFaceWhoTitle	negotovo	oznaka izbire z možnostma »Kdor koli« / »Izbrane osebe« (»Faces that count«); dobesedno »Detect faces«
 settings_screensaver_immich_connection	screensaverMediaUnreachable	placeholder v sklonu	»Naslov {url}«
 settings_screensaver_immich_connection	settingScreensaverImmichApiKeyDescription	drugo	pot v vmesniku Immich (Account Settings → API Keys) prevedena kot pri D13
 settings_screensaver_immich_filters	screensaverMediaDateFormat	negotovo	»YYYY-MM-DD« zapisano kot slovenski vzorec »LLLL-MM-DD«
@@ -143,7 +252,11 @@ settings_screensaver_immich_source	screensaverMediaItems	preoblikovano zaradi š
 settings_screensaver_media_camera	screensaverMediaCameras	preoblikovano zaradi števila	»{count} cameras«
 settings_screensaver_media_camera	screensaverMediaOneCamera	negotovo	predvidoma samo za {count} = 1
 settings_screensaver_media_gallery	screensaverMediaSelected	preoblikovano zaradi števila	»{count} selected«
+settings_screensaver_media_url	screensaverMediaUrlMetadata	negotovo	usklajeno z »Ohranjevalnik zaslona s spletno sliko«
+settings_screensaver_media_url	screensaverMediaUrlPage	negotovo	način se imenuje »URL slike«; »z URL-jem slike« bi zahtevalo sklanjanje kratice, zato »s spletno sliko«
 settings_screensaver_motion_detection	settingMotionEntityDescription	negotovo	occupancy = zasedenost (razred senzorja v HA), presence = prisotnost; drugje je Occupancy kot oznaka prevedeno »Prisotnost«
+settings_screensaver_person_detection	screensaverDetectionAiLogging	negotovo	AI = UI (umetna inteligenca); nastavitev v storitvi podjetja Meta
+settings_screensaver_person_detection	screensaverDetectionAiLoggingOff	negotovo	»Enable AI logging« je ime nastavitve v Metini storitvi (ni slovenske različice), zato ostane angleško
 settings_screensaver_person_detection	screensaverDetectionClear	negotovo	Clear kot stanje senzorja osebe (nikogar ni)
 settings_screensaver_person_detection	screensaverDetectionHoursAgo	preoblikovano zaradi števila	okrajšana enota
 settings_screensaver_person_detection	screensaverDetectionLastHeartbeat	drugo	{ago} je npr. »pred 5 s«, zato dvopičje namesto »Last heartbeat {ago}«
@@ -157,32 +270,59 @@ settings_screensaver_widget_weather	screensaverOverlayFeelsLike	negotovo	oznaka 
 settings_screensaver_widget_weather	screensaverWeatherFeelsLikeValue	negotovo	vrstica pod temperaturo; mora se ujemati z oznako v screensaverOverlayFeelsLikeOnlyHelp
 settings_search_extras	searchHaProxy	negotovo	»Serve a plain-http Home Assistant through a secure proxy« preoblikovano z vidika uporabnika
 settings_search_extras	searchMasterVolume	negotovo	»faders scale under« razumljeno kot: drsnika delujeta kot delež glavne glasnosti
+settings_todo	settingTodoAllowDeleteDescription	negotovo	mora se ujemati z gumboma v todo (todoClearCompleted »Clear completed«), ki ju prevaja druga serija
+settings_todo	settingTodoOpenOnTitle	negotovo	EN »Open on«; možnosti »Prvi seznam« / »Nazadnje odprti seznam«
 settings_voice_satellite_appearance	voicePreviewAnswer	drugo	72° (Fahrenheit) prilagojeno na 22 °C, kot predlaga opis
 settings_voice_satellite_assistant	settingVoiceFollowupDelayTitle	negotovo	follow-up = nadaljevanje pogovora (v glosarju negotovo)
 settings_voice_satellite_assistant	voicePreferred	negotovo	možnost izbire cevovoda (prednostni cevovod v HA)
-settings_voice_satellite_general	voiceHaAddHint	drugo	[D13] pot v HA prevedena (Settings, Devices & services)
 settings_voice_satellite_general	voiceHaSelectsReloadHint	negotovo	»Assistant and Wake word selects« opisano kot izbiri, ne z imeni entitet; [D13] pot v HA prevedena
-settings_voice_satellite_migration	voiceCheckEsphomeBad	drugo	[D13] pot v HA prevedena (Settings, Devices & services)
-settings_voice_satellite_migration	voiceCheckHaBad	negotovo	»Home Assistant Setup« (stran v aplikaciji) = nastavitve Home Assistant
-settings_voice_satellite_migration	voiceMigrationStillPoint	placeholder v sklonu	»na satelit {satellite}«
-settings_voice_satellite_migration	voiceStepSave	drugo	koraki selitve kot samostalniki (Shranjevanje, Ustavitev, Začetek …), ker so prikazani kot potek
+settings_voice_satellite_general	voiceSectionIsolation	drugo	enako angleščini; ime funkcije Voice Match, po navodilu ostane angleško
+settings_voice_satellite_general	voiceSectionRecognition	drugo	enako angleščini; ime funkcije Voice Match, po navodilu ostane angleško
+settings_voice_satellite_general	voiceSectionTrimming	drugo	enako angleščini; ime funkcije Voice Match, po navodilu ostane angleško
+settings_voice_satellite_general	voiceSectionWakeWordAligner	drugo	enako angleščini; ime funkcije Voice Match, po navodilu ostane angleško
 settings_voice_satellite_realtime	settingVoiceRealtimeGeminiSearchTitle	drugo	enako angleščini, ime orodja Google
 settings_voice_satellite_realtime	settingVoiceRealtimeModelTitle	drugo	enako angleščini
 settings_voice_satellite_realtime	voiceRealtimeOption	drugo	enako angleščini [D15]
-settings_voice_satellite_setup	voiceLearnMore	negotovo	za besedilom sledi povezava voiceGithub; »Learn more about « preoblikovano v »Več informacij: «
 settings_voice_satellite_setup	voiceValidate	negotovo	»Home Assistant Setup« (stran v aplikaciji) = nastavitve Home Assistant
 settings_voice_satellite_tester	voiceLogConfidence	negotovo	conf = confidence, okrajšano »zaup.« (zaupanje)
 settings_voice_satellite_tester	voiceLogDistance	negotovo	ed = edit distance, okrajšano »razd.« (urejevalna razdalja)
+settings_voice_satellite_timers	settingTimersDismissAfterDescription	negotovo	gumb voiceTimerDismiss (voice_timers) prevaja druga serija; po glosarju Dismiss (opozorilo) = »Opusti«, mora se ujemati
+settings_voice_satellite_voice_match	settingVoiceMatchIsolationDescription	negotovo	»The command waits for it once they stop«: razumljeno kot »ko govorec utihne, ukaz počaka na izolacijo« (tako tudi de, it)
+settings_voice_satellite_voice_match	settingVoiceMatchPolicyTitle	negotovo	EN »Answer« (oznaka izbire z možnostma »Kdor koli« / »Izbrane osebe«); TM »Sprejemanje/Sprejmi« velja za interkom
 settings_voice_satellite_wake_word	settingVoiceStopWordDescription	negotovo	beseda za ustavitev je angleški model »stop«, zato ostane nespremenjena
-settings_voice_satellite_wake_word	voiceCacheCount	preoblikovano zaradi števila	»Cleared {count}« z dvopičjem
 settings_voice_satellite_wake_word	voiceModelNoModelFile	placeholder v sklonu	»za model {name}«
 settings_voice_satellite_wake_word	voiceModelOwwWindow	negotovo	embedding window = okno vdelav
-settings_voice_satellite_wake_word	voiceWakeWordResumeTimeoutSecondsDescription	negotovo	voice turn = glasovna izmenjava; self-heal = samopopravljanje
 settings_web_browsing_url_filter	urlFilterTitle	negotovo	ime strani in vrstice; »Filter URL« brez sklanjanja kratice
 settings_web_browsing_url_filter	urlFilterTypeWildcard	negotovo	Wildcard = nadomestni znaki (vzorec z *)
 setup_connect	setupConnectLead	drugo	[D13] pot v HA prevedena (Profile → Security → Long-lived access tokens), enako v setupInvalidTokenHelp in setupEnterTokenHelp
+setup_connect	setupEnterTokenHelp	drugo	pot v HA (D13): zavihek Varnost v profilu
+setup_navigation	setupStepProgress	preoblikovano zaradi števila	vzorec »Korak … od …« iz razdelka 16, brez sklona po številu
+setup_qr_scanner	setupQrScreenLightOff	negotovo	screen light (bel zaslon okoli predogleda kamere, ki osvetli kodo); ločeno od »svetilka« (flash)
+setup_qr_scanner	setupQrScreenLightOn	negotovo	kot setupQrScreenLightOff
 setup_restore	setupFinishOnDeviceHelp	drugo	vezaj » - « kot pomišljaj zamenjan s podpičjem
-setup_voice_satellite	setupNewSatelliteHelp	drugo	[D13] pot v HA prevedena (Settings → Devices & Services → Voice Satellite → Add Entry)
-setup_voice_satellite	setupVoiceAddHint	drugo	[D13] pot v HA prevedena (Settings, Devices & services)
-setup_voice_satellite	setupVoiceMigratedHelp	negotovo	»its satellite« razumljeno kot satelit, izbran pri selitvi
+setup_voice_satellite	setupCustomizeRecommended	preoblikovano zaradi števila	preoblikovano zaradi števila: »omogočeno: {enabled} od {total}«
+todo	recognitionCardTodoFocused	negotovo	pogled Opravila je prikazal seznam prepoznane osebe; omejitev na dve ali tri besede
+todo	todoClearCompletedConfirm	preoblikovano zaradi števila	preoblikovano zaradi števila
+todo	todoOpenCount	preoblikovano zaradi števila	preoblikovano zaradi števila
+todo	todoOpenLabel	preoblikovano zaradi števila	sledi velikemu številu na kartici Število; »neopravljeno« kot napis, ker se pridevnik ne bi ujemal z vsemi števili
+todo	todoOverdueCount	negotovo	overdue = zapadlo (rok je potekel); uporabljeno dosledno v celotni datoteki
+todo	todoOverdueShort	preoblikovano zaradi števila	preoblikovano zaradi števila; sledi štetju neopravljenih
+todo	todoToDoCount	preoblikovano zaradi števila	preoblikovano zaradi števila
+todo	todoUpcoming	negotovo	seznam opravil z rokom v naslednjih sedmih dneh
+users	settingUsersAllowManualSwitchDesc	negotovo	ime dovoljenja Switch profiles = »Preklopi profil« po glosarju (razdelek 19); uskladiti z oznako dovoljenja v C08
+users	usersBadgeGroundControl	drugo	enako angleščini; ime izdelka (glosar 19)
+users	usersBadgeMusicAssistant	drugo	enako angleščini; ime izdelka
+users	usersDeleteTitle	placeholder v sklonu	velja za uporabnika ali vlogo, zato brez samostalnika pred imenom; ime v narekovajih v imenovalniku
+users	usersImportChooseAdmin	negotovo	ime vloge Admin = »Skrbnik« (z veliko začetnico kot ime vloge); uskladiti z usersRoleAdmin v C08
+users	usersPermLibraryHiddenDesc	negotovo	»Browse folders« = mape zavihka Browse v Glasbeni knjižnici; ime zavihka (libraryBrowse) uskladiti, predvideno »Brskanje«
+users	usersPermMaWebTitle	drugo	enako angleščini; ime izdelka (kot settingKioskAllowMusicTitle)
+users	usersRemoveRoleRowHint	negotovo	ime vloge Guest = »Gost«; uskladiti z usersRoleGuest v C08
+users	usersRoleHousehold	negotovo	ime vloge za člane gospodinjstva; po glosarju household = gospodinjstvo
+users	usersRoleRestricted	negotovo	ime vloge; samostalniška zveza namesto pridevnika »Omejeno«, da se ujema z imeni Skrbnik, Gost
+users	usersSectionGroundControl	drugo	enako angleščini; ime izdelka (glosar 19)
+users	usersSectionHomeAssistant	drugo	enako angleščini; ime izdelka
+users	usersSectionMusicAssistant	drugo	enako angleščini; ime izdelka
+voice_match_enrollment	voiceMatchEnrollDone	placeholder v sklonu	»{name} is enrolled« brez deležnika, ki bi se moral spolsko ujemati z imenom
+voice_match_enrollment	voiceMatchEnrollDoneDetail	preoblikovano zaradi števila	preoblikovano zaradi števila (dvopičje, okrajšana enota)
+voice_match_enrollment	voiceMatchEnrollTitle	placeholder v sklonu	»Enrolling {name}« preoblikovano z dvopičjem, da ime ostane v imenovalniku
 voice_results	voiceFinancialOpen	negotovo	finančni izrazi: Otvoritev, Najvišja, Najnižja, Tržna kap.

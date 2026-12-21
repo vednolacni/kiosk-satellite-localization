@@ -802,3 +802,214 @@ Vsa taka sporočila (približno 85) dobijo zastavico »preoblikovano zaradi šte
 | sounds folder | mapa zvokov | B16 | |
 | Open / High / Low / MCap (finance) | Otvoritev / Najvišja / Najnižja / Tržna kap. | B16 | negotovo |
 | Set up\nKiosk Satellite | Nastavite\nKiosk Satellite | B16 | |
+
+---
+
+## 19. Novi izrazi ob uskladitvi z upstream `dcc0aac` (2026-12-21)
+
+Katalog je zrasel s 3951 na 6222 sporočil (217 datotek). Spodnji izrazi veljajo za vse nove serije (C01 in naprej); prevajalci serij jih dopolnijo v razdelku 20.
+
+| EN | SL | Opomba |
+|---|---|---|
+| Ground Control, Kiosk Satellite Ground Control | **Ground Control** (ne prevajamo) | po D1: »strežnik Ground Control«, »povezava z Ground Control«; vir: »Keep Ground Control unchanged« |
+| Voice Match, Vision Match | **Voice Match**, **Vision Match** (ne prevajamo) | ime funkcije; »funkcija Voice Match« |
+| Compass, Compass navigation | **Compass** (ne prevajamo); »navigacija Compass« | vir: »Keep Compass unchanged« |
+| Quick Controls / Quick controls | **Hitri kontrolniki** | že v prevodu (overview) |
+| Users & Roles | **Uporabniki in vloge** | |
+| user / role / permission / capability override | uporabnik / vloga / dovoljenje / preglasitev zmožnosti | |
+| profile, switch profiles, profile switcher | profil, preklopi profil, izbirnik profilov | |
+| admin (uporabnik) | skrbnik | skladno z D3 |
+| Music Library | **Glasbena knjižnica** | |
+| Battery Saver Mode | **Način varčevanja z baterijo** | |
+| Companion screen | **Spremljevalni zaslon** | |
+| native dashboard | **izvorna nadzorna plošča** | »native« = izvorno (že v prevodu) |
+| card / badge / section / view (nadzorne plošče) | kartica / značka / razdelek / pogled | *HA*; »pill« ostane značka (D16) |
+| To-do, to-do list, to-do item | **Opravila**, seznam opravil, opravilo | *HA* |
+| Calendar, event, all-day | Koledar, dogodek, celodnevni | *HA* |
+| Up next | Sledi | že v prevodu |
+| Celestial (ohranjevalnik) | **Zvezdno nebo** | |
+| Equalizer | **Izenačevalnik** | *Android* |
+| Adaptive volume | **Prilagodljiva glasnost** | kot »Prilagodljiva svetlost« |
+| LED Control, LED group | **Upravljanje lučk LED**, skupina lučk LED; kratko »lučke LED« | |
+| Navigation (stran nastavitev) | **Navigacija** | |
+| vacuum | sesalnik | *HA* |
+| enrollment (glas, obraz) | **vpis** (vpis glasu, vpis obraza) | |
+| face recognition / face detection | prepoznavanje obraza / zaznavanje obraza | |
+| onboarding | uvodna nastavitev | |
+| tutorial | vodič | |
+| eyebrow (oznaka nad naslovom) | prevedemo samo besedilo, velika začetnica kot drugje | |
+
+## 20. Dodatki serij C01 do C09 (za pregled)
+
+| EN | SL | Serija | Opomba |
+|---|---|---|---|
+| system image (Echo Dot) | sistemska slika | C01 | »Na voljo je nova sistemska slika« |
+| Schedule (pogled koledarja) | Razpored | C01 | kot Google Koledar; Day/Week/Month = Dan/Teden/Mesec |
+| All day / all-day event | Ves dan / celodnevni dogodek | C01 | |
+| read only (koledar) | samo za branje | C01 | |
+| ingress (HA) | ingress | C01 | nepreveden; »Stran ingress«, »Strani ingress«; negotovo |
+| HA Pages / Home Assistant page | Strani HA / Stran Home Assistant | C01 | |
+| artist / album / track / playlist | izvajalec / album / skladba / seznam predvajanja | C01 | glasbena knjižnica |
+| genre | zvrst | C01 | |
+| podcast / episode / audiobook | podkast / epizoda / zvočna knjiga | C01 | |
+| radio (vrsta zadetka) | radijska postaja | C01 | seznam ostane »Radio« |
+| Discover / Browse / Library / Search (strani knjižnice) | Odkrivanje / Brskanje / Knjižnica / Iskanje | C01 | samostalniki v navigaciji; gumb Browse ostane »Prebrskaj« |
+| tile (mreža) | ploščica | C01 | |
+| rail (navigacija) | vrstica z ikonami | C01 | sidebar = stranska vrstica |
+| Grid density: Comfortable / Standard / Compact | Gostota mreže: Udobno / Običajno / Kompaktno | C01 | |
+| Play next / Plays next (toast) | Predvajaj naslednje / Predvajano bo naslednje | C01 | |
+| Group (zvočniki, gumb) / Group (drsnik glasnosti) | Združi / Skupina | C01 | |
+| plugin view | pogled vtičnika | C01 | |
+| plugin secrets | skrivnosti vtičnikov | C01 | |
+| Press / Double press / Hold (strojni gumb) | Pritisk / Dvojni pritisk / Pridržanje | C01 | |
+| Action / Microphone (strojna gumba) | gumb za dejanje / gumb za mikrofon | C01 | negotovo |
+| Voice call / Video call / Voice only | Glasovni klic / Videoklic / Samo glas | C01 | |
+| Got it | Razumem | C01 | |
+| Skip | Preskoči | C01 | |
+| Clear all | Počisti vse | C01 | |
+| Teal / Rust / Plum / Ochre / Sage / Rose / Slate | Modrozelena / Rjasta / Slivova / Okrasta / Žajbljeva / Rožnata / Skrilasta | C01 | pridevniki k »barva« |
+| Community Plugins (imenik vtičnikov) | imenik vtičnikov skupnosti | C02 | opisni prevod imena imenika; »V imeniku vtičnikov skupnosti«, »Ni v imeniku vtičnikov skupnosti« |
+| Return to center (navigacija Compass, v besedilu) | »Vrnitev na sredino« | C02 | predpostavka; ime nastavitve prevaja druga serija, uskladiti |
+| Battery Saver (kratko, ploščica) | Varčevanje z baterijo | C02 | dolgo ime ostane »Način varčevanja z baterijo« |
+| Multicast lock / Audio lock | Zaklep multicast / Zaklep zvoka | C02 | po vzoru »Zaklep Wi-Fi« |
+| Headless mode | Način brez zaslona | C02 | naprava brez zaslona |
+| Move / Move music to (glasba na drug zvočnik) | Premakni / Premakni glasbo na zvočnik | C02 | |
+| Plays on (meni zvočnikov) | Zvočnik za predvajanje | C02 | »Plays on: {name}« = »Zvočnik za predvajanje: {name}« |
+| Any track / Any favorite (naključna izbira) | Katera koli skladba / Kar koli iz priljubljenih | C02 | |
+| Whole album / Everything by {name} | Celoten album / Vse od izvajalca {name} | C02 | |
+| Camera rotation / clockwise / counterclockwise | Zasuk kamere / v smeri urinega kazalca / v nasprotni smeri urinega kazalca | C02 | |
+| Motion events (ONVIF) | dogodki gibanja | C02 | |
+| lane (pogled Dan v koledarju) | stolpec | C02 | negotovo |
+| by {author} | Avtor: {author} | C02 | |
+| toast (system toast notification) | pojavno obvestilo / pojavno sporočilo | C03 | »Pokaži sistemska pojavna obvestila« |
+| Drawer menu items | Elementi menija kioska | C03 | po D4 |
+| voiceprint | glasovni odtis | C03 | |
+| Chosen people (možnost) | Izbrane osebe | C03 | tudi Screensaver, Glance, Voice Match, Calendar |
+| X for (kdo; npr. Skip the PIN for, Finger gestures for) | Kdo lahko … (»Kdo lahko preskoči PIN«) | C03 | možnosti Kdor koli / Nihče / Izbrane osebe ostanejo v imenovalniku |
+| Ground Control Vision Match (naslov skupine) | Ground Control Vision Match | C03 | ne prevajamo |
+| recognition card | kartica prepoznavanja | C03 | |
+| Show arrivals / face actions | Pokaži prihode / Pokaži dejanja prepoznavanja obraza | C03 | |
+| Presence sensors | Senzorji prisotnosti | C03 | imeni senzorjev »Presence«, »Looking at the kiosk« ostaneta angleški |
+| Enroll a face / Face enrolled | Vpiši obraz / Obraz je vpisan | C03 | |
+| lights (LED Control) | lučke | C03 | »Kako močno lučke svetijo v tem primeru.« |
+| Effect (LED) | Učinek | C03 | možnosti: Enakomerno, Dihanje, Pulziranje, Srčni utrip, Valovanje, Lesketanje, Iskrenje, Migetanje, Komet, Tekoče lučke, Prelet, Pahljača, Polnjenje, Dvojna orbita, Nihalo, Mavrica, Menjavanje barv, Mavrični komet, Mavrično iskrenje, Soj sveč, Taborni ogenj, Lava, Severni sij, Sončni zahod, Ocean, Ivje, Gozd, Sladkorna palčka, Praznično, Neon |
+| Accent color | Barva poudarka | C03 | *Android* |
+| arc (LED) | lok | C03 | |
+| Call buttons (interkom) | Gumbi med klicem | C03 | |
+| Video calls | Videoklici | C03 | |
+| CPU clock | Frekvenca procesorja | C03 | |
+| Classic navigation | klasična navigacija | C03 | v besedilu; »navigacija Compass« |
+| Allowed Apps | Dovoljene aplikacije | C03 | |
+| Install from / Install until | Namesti od / Namesti do | C03 | posodobitve Androida |
+| Compass center / center view | središče / osrednji pogled | C04 | kot v C00 (»Privzeti osrednji pogled«) |
+| Classic (slog navigacije, slog merilnika) | Klasično | C04 | srednji spol kot druge možnosti |
+| Up / Right / Down / Left (strani postavitve Compass, robovi) | Zgoraj / Desno / Spodaj / Levo | C04 | prislovi, ker stojijo pred »{side}, prvi pogled« |
+| swipe (Compass) | vlečenje, preklapljati z vlečenjem | C04 | glosar: povlecite |
+| tap action | dejanje ob dotiku | C04 | |
+| AirPlay receiver / sender | sprejemnik AirPlay / pošiljatelj | C04 | |
+| pairing / paired / pairing token | seznanitev / seznanjeno / žeton za seznanitev | C04 | Sendspin |
+| Native Dashboards | Izvorne nadzorne plošče | C04 | glosar 19: izvorna nadzorna plošča |
+| dock (izvorna nadzorna plošča) | zasidrana vrstica | C04 | **negotovo**, uskladiti s C05/C06 (Add dock, Dock settings) |
+| theme names Default / Glass / Notebook / Wood | Privzeta / Steklo / Zvezek / Les | C04 | Privzeta v spolu besede tema |
+| card / section (urejevalnik) | kartica / razdelek | C04 | glosar 19 |
+| Cover (kartica, HA) | Senčilo | C04 | |
+| Vacuum / Return to dock | Sesalnik / Vrni na polnilno postajo | C04 | |
+| Stack / Gauge / Map / Separator / Popup / Swipe / Tabs (kartice) | Sklad / Merilnik / Zemljevid / Ločilo / Pojavno okno / Listanje / Zavihki | C04 | |
+| Pill (kartica) | Kapsula | C04 | značka je zasedena za Badges |
+| Mini graph | Mini graf | C04 | |
+| Colors by value / Colors by state | Barve po vrednosti / Barve po stanju | C04 | |
+| condition / visibility | pogoj / vidnost | C04 | All of / Any of = Vsi pogoji / Kateri koli pogoj |
+| Preview as | Predogled kot | C04 | |
+| zone / tracker (HA) | cona / sledilnik | C04 | |
+| Min / Avg / Max (oznake) | Min. / Povpr. / Maks. | C04 | |
+| Redo | Ponovi | C04 | Undo ostane Razveljavi |
+| Household (skupina menija) | Gospodinjstvo | C04 | kot B11 |
+| LED status lights | lučke stanja | C04 | glosar: lučke LED |
+| dock (pas kartic ob robu izvorne nadzorne plošče) | zasidrana vrstica (Add dock = Dodaj zasidrano vrstico) | C05 | negotovo; C04 ga uporablja v nativeDashboardsReplaceText |
+| cover (HA, entiteta/kartica) | senčilo (Cover open and close = Odpiranje in zapiranje senčila) | C05 | negotovo, preveri slovenski HA; C04 ima kartico Cover |
+| climate (HA) | klimatska naprava | C05 | |
+| Tile (kartica HA) | Ploščica | C05 | |
+| Glance (kartica HA) | Hitri pregled | C05 | »Pregled« = Overview |
+| template (HA, nadzorna plošča) | predloga | C05 | Start from template = Začni iz predloge |
+| scene (HA) | scena | C05 | |
+| more info (pogovorno okno HA) | Več informacij | C05 | |
+| Perform action / Navigate (dejanje kartice) | Izvedi dejanje / Navigiraj | C05 | |
+| Primary info / Secondary info | Glavni podatki / Dodatni podatki | C05 | |
+| viewport (oddaljeni urejevalnik) | vidno območje | C05 | |
+| power grid / solar / home (Energy flow) | omrežje / sončna elektrarna / dom | C05 | grid ni »mreža« |
+| Energy settings (stran HA) | nastavitve energije v sistemu Home Assistant | C05 | |
+| swipe (vrtiljak) | vlečenje | C05 | kot obstoječi settingHaDashboardCarouselDescription |
+| Discard (urejevalnik) | Zavrzi; Discard changes? = Ali želite zavreči spremembe? | C05 | |
+| edit session | seja urejanja | C05 | |
+| entity IDs | ID-ji entitet | C05 | kot obstoječi esphomeExcludedInvalid |
+| Its cards are removed with it. Undo brings them back until you tap Done. | Z njim/njo se odstranijo tudi njegove/njene kartice. Dokler se ne dotaknete »Končano«, jih lahko vrnete z »Razveljavi«. | C05 | uskladi s C04 (razdelek, pogled) |
+| popup (pojavno okno na nadzorni plošči) | pojavno okno | C06 | uskladiti s C04 (kartica Popup) |
+| key / value (YAML) / key: value lines | ključ / vrednost / vrstice oblike ključ: vrednost | C06 | urejevalnik kode |
+| entry (seznama v kodi) | element (seznama) | C06 | |
+| Edit as code / Dashboard code | Uredi kot kodo / Koda nadzorne plošče | C06 | |
+| zone (HA) / home zone | cona / domača cona | C06 | *HA*; area ostane »območje« |
+| device tracker | sledilnik naprave | C06 | *HA* |
+| room noise | hrup v prostoru | C06 | prilagodljiva glasnost |
+| navigation bar / taskbar | vrstica za krmarjenje / opravilna vrstica | C06 | *Android* |
+| bass / mids / treble | nizki / srednji / visoki toni | C06 | izenačevalnik |
+| preamp | predojačanje | C06 | |
+| Point at the sky | Usmeri v nebo | C06 | ime funkcije, v besedilu v »…« |
+| timelapse (Zvezdno nebo) | pospešen čas | C06 | |
+| Moon phase | Lunina mena | C06 | |
+| Hand Clock | Ura s kazalci | C06 | ob Digitalna/Preklopna/Valjčna ura |
+| Statistic (kartica) / Period | Statistika / Obdobje | C06 | |
+| Same as Settings | Kot v nastavitvah | C06 | |
+| Chosen people (možnost) | Izbrane osebe | C07 | Vision Match / Voice Match; »Pri možnosti »Izbrane osebe« …« |
+| Anyone recognized / Anyone enrolled | Vsaka prepoznana oseba / Vsaka vpisana oseba | C07 | enrolled = vpisan (glej vpis) |
+| tap action | dejanje ob dotiku | C07 | Na prvi pogled |
+| screen light / face light | zaslonska luč / osvetlitev obraza | C07 | flashlight ostane »svetilka« |
+| progress bar | vrstica napredka | C07 | že v obstoječem prevodu (Sendspin) |
+| Image URL (način ohranjevalnika) | URL slike; stran »Ohranjevalnik zaslona s spletno sliko« | C07 | negotovo |
+| Native Dashboard screensaver | Ohranjevalnik zaslona z izvorno nadzorno ploščo | C07 | |
+| Calendar screensaver | Ohranjevalnik zaslona s koledarjem | C07 | |
+| voice session | glasovna seja | C07 | |
+| paired (spremljevalni zaslon, kiosk) | seznanjen; Not paired = Ni seznanjeno | C07 | |
+| companion screen mode | način spremljevalnega zaslona | C07 | |
+| Timers view | pogled časovnikov | C07 | kot »pogled kamer« |
+| Full screen view / Audio only (prikaz časovnikov) | Celozaslonski pogled / Samo zvok | C07 | |
+| Share timers / Share with / Shared timers | Deli časovnike / Deli z / Deljeni časovniki | C07 | |
+| Dismiss (gumb na izteklem časovniku) / Dismiss after | Opusti / Opusti po | C07 | po glosarju (opozorilo) |
+| Recognition, Trimming, Wake Word Aligner, Isolation | ne prevajamo (imena funkcij Voice Match) | C07 | »Omogoči Trimming«, »funkcija Isolation« |
+| Ground Control (v stavku) | strežnik Ground Control; »the Ground Control app« = aplikacija Ground Control | C07 | po D1 in razdelku 19 |
+| Speaker sensor | senzor govorca | C07 | |
+| light ring / listening arc | svetlobni obroč / lok poslušanja | C07 | |
+| AI (Meta) | UI | C07 | »Beleženje UI« |
+| Answer (Voice Match, komu kiosk odgovarja) | Komu odgovarja | C07 | interkom ostane »Sprejemanje« |
+| overdue (opravilo) | zapadlo | C08 | »Zapadlo · {count}«, »Zapadlo: {count}« |
+| completed (opravila) / done | dokončano / opravljeno | C08 | »Pokaži dokončana«, »Označi … kot opravljeno«, »Vse opravljeno« |
+| due date | rok | C08 | »Odstrani rok«, »Rok danes · {count}« |
+| open (neopravljena opravila, štetje) | neopravljeno | C08 | »Neopravljeno: {count}« |
+| Upcoming (seznam opravil) | Prihajajoče | C08 | negotovo |
+| checkbox | potrditveno polje | C08 | |
+| screen light (osvetlitev kode QR z belim zaslonom) | zaslonska osvetlitev | C08 | ločeno od »svetilka« (flash) |
+| recognition card | kartica prepoznave | C08 | |
+| Guest (vloga, uporabnik) | Gost | C08 | |
+| Admin (vloga) / Admin profile | Skrbnik / skrbniški profil | C08 | |
+| Household (vloga) | Gospodinjstvo | C08 | negotovo |
+| Restricted (vloga) | Omejen dostop | C08 | negotovo |
+| allowed users (on this kiosk) | dovoljeni uporabniki (na tem kiosku) | C08 | |
+| Switch profiles (dovoljenje) | Preklop profilov | C08 | |
+| profile switcher | izbirnik profilov | C08 | že v glosarju 19 |
+| personal PIN | osebna koda PIN | C08 | |
+| Accent color | Barva poudarka | C08 | |
+| person (HA entiteta) | oseba; »Oseba v sistemu Home Assistant«, »entitete oseb« | C08 | |
+| playlist | seznam predvajanja | C08 | |
+| render scale | merilo upodabljanja | C08 | |
+| geolocation | geolokacija | C08 | »Geolokacija HTML5« |
+| Fine-tune (sensitivity) | natančna nastavitev | C08 | |
+| Arbitration offset | Zamik usklajevanja | C08 | |
+| Voice To-do | Glasovno upravljanje opravil | C08 | |
+| Quick Controls (v besedilu) | Hitri kontrolniki, sklanjano z veliko začetnico (»v Hitrih kontrolnikih«, »Pokaži v Hitrih kontrolnikih«) | C09 | ime funkcije kot Glasbena knjižnica |
+| Guest (ime vloge) / guests | Gost / gostje (»Dovoljenja za goste«) | C09 | uskladiti s C08 (usersRoleGuest) |
+| Admin (ime vloge) | Skrbnik | C09 | uskladiti s C08 (usersRoleAdmin) |
+| role override: Use kiosk setting / Allow / Not allowed | Uporabi nastavitev kioska / Dovoli / Ni dovoljeno | C09 | |
+| role permission labels (Change …, Add and edit …, Delete …) | samostalniki: Menjava …, Dodajanje in urejanje …, Brisanje … | C09 | opisi: »Dovoli …« ali 3. oseba »Odpre …« |
+| view names in text (Calendar, To-do, Music Library) | pogled »Koledar«, pogled »Opravila«, pogled »Glasbena knjižnica« | C09 | |
+| plugin views | pogledi vtičnikov | C09 | |
+| Time's up (časovnik) | Čas se je iztekel | C09 | |
+| Enrolling {name} / {name} is enrolled | Vpis glasu: {name} / Vpis končan: {name} | C09 | |
