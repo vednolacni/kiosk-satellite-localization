@@ -1,5 +1,4 @@
 <!-- Title: Add Slovenian (sl) translation -->
-<!-- Fill in the three places marked TODO before submitting, then delete this comment. -->
 
 Closes #24
 
@@ -10,7 +9,7 @@ Closes #24
 - Screens or messages changed: new language, the complete catalog (217 files, 6,222 messages). Only `translations/sl/*_sl.arb` is added; nothing in `source/`, `metadata/`, `.github/` or `CREDITS.md`.
 - Fluency and regional variant: native Slovenian speaker; standard Slovenian, no regional variant.
 - Other people who contributed wording, if any: none.
-- AI or machine translation assistance, if used (product, account type, terms link and scope): Claude by Anthropic, used through Claude Code. Account type: TODO (e.g. Claude Pro / Max / Team). Terms: TODO (consumer accounts: https://www.anthropic.com/legal/consumer-terms; Team or Enterprise: https://www.anthropic.com/legal/commercial-terms). Scope: Claude drafted the translations from the English source, its context notes and a Slovenian glossary that I approved, and ran a second review pass. I made the terminology decisions and reviewed every message for meaning, grammar and consistency.
+- AI or machine translation assistance, if used (product, account type, terms link and scope): Claude by Anthropic, used through Claude Code. Account type: personal Claude Max subscription. Terms: Anthropic Consumer Terms, https://www.anthropic.com/legal/consumer-terms. Scope: Claude drafted the translations from the English source, its context notes and a Slovenian glossary that I approved, and ran a second review pass. I made the terminology decisions and reviewed every message for meaning, grammar and consistency.
 - Optional training and content sharing disabled before use (or disclose earlier use): yes, the option to use my chats to improve Claude was turned off before any project material was used.
 
 ## Validation
@@ -123,7 +122,7 @@ See the [font review guide](https://github.com/jxlarrea/kiosk-satellite-localiza
 
 ## Public credit
 
-- Preferred name or pseudonym: TODO
+- Preferred name or pseudonym: vednolacni
 - GitHub profile link, optional: https://github.com/vednolacni
 
 ## Before review
