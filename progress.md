@@ -80,3 +80,4 @@ Faza 2 končana 2026-10-15: 3951/3951 sporočil v 198 datotekah, 187 zastavic (n
 - Vneseno 696 sprememb + 32 globalnih (G1, G2, G3); `settingAllowMixedContentDescription` preoblikovan, ker »https://.« podre preverjanje URL-jev; FOV označen kot enak angleščini.
 - Commit `f69d796` na `sl`. check.py 0 težav, verify.py 0 napak, `catalog.py validate` izhod 0, base-ref: `sl: new language; 0 missing; 0 source changes need review`, pytest 118 uspešnih.
 - 2026-12-21: `issue.md` posodobljen na 217 datotek, 6222 sporočil, revizija `3ef17f3`, 76 preoblikovanih sporočil (okoli 75); uporabnik ga odpre sam.
+- 2026-12-21: uporabnik odprl upstream issue https://github.com/jxlarrea/kiosk-satellite-localization/issues/24 (še brez odgovora).
