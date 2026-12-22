@@ -5,8 +5,8 @@ Closes #24
 ## Translation
 
 - Language tag: `sl`
-- English source revision (sync with current `main` before requesting review): `2f9dc11c87a0f7f7134cf1900da467b25a4c85a1` (repository `main` at `fc57f69`)
-- Screens or messages changed: new language, the complete catalog (217 files, 6,261 messages). Only `translations/sl/*_sl.arb` is added; nothing in `source/`, `metadata/`, `.github/` or `CREDITS.md`.
+- English source revision (sync with current `main` before requesting review): `e599364ee24b5f2072dcb5875b9ddcc4038bc2da` (repository `main` at `e81ec06`)
+- Screens or messages changed: new language, the complete catalog (217 files, 6,259 messages). Only `translations/sl/*_sl.arb` is added; nothing in `source/`, `metadata/`, `.github/` or `CREDITS.md`.
 - Fluency and regional variant: native Slovenian speaker; standard Slovenian, no regional variant.
 - Other people who contributed wording, if any: none.
 - AI or machine translation assistance, if used (product, account type, terms link and scope): Claude by Anthropic, used through Claude Code. Account type: personal Claude Max subscription. Terms: Anthropic Consumer Terms, https://www.anthropic.com/legal/consumer-terms. Scope: Claude drafted the translations from the English source, its context notes and a Slovenian glossary that I approved, and ran a second review pass. I made the terminology decisions and reviewed every message for meaning, grammar and consistency.
@@ -21,7 +21,7 @@ Closes #24
   - Extra checks of my own: placeholders, URLs, line breaks, Slovenian quotation marks »…«, single-character ellipsis, no en or em dashes, spaces before % and units.
 - Screens checked in the app, if any: none yet.
 - Wording or layout that needs reviewer input:
-  - **Plural forms** (see #24): ICU plurals are not supported, so the 76 messages whose grammar depends on a number are rephrased to read correctly for any number, e.g. `{count} views` → »Pogledi: {count}«, `{count} min ago` → »pred {count} min«. All of them are listed below.
+  - **Plural forms** (as agreed in #24): ICU plurals are not supported, so the 76 messages whose grammar depends on a number are rephrased to read correctly for any number, e.g. `{count} views` → »Pogledi: {count}«, `{count} min ago` → »pred {count} min«. All of them are listed below.
   - Product and feature names stay in English and are not declined: Home Assistant, Kiosk Satellite, Voice Satellite, ESPHome, Ground Control, Voice Match, Vision Match, Compass, Music Assistant, Immich, Sonos and others. Case is carried by a common noun before them (»v sistemu Home Assistant«).
   - Some Slovenian labels are longer than the English ones (for example »Način varčevanja z baterijo« for Battery Saver Mode). I'm happy to shorten any that don't fit.
 
