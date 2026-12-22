@@ -5,8 +5,8 @@ Closes #24
 ## Translation
 
 - Language tag: `sl`
-- English source revision (sync with current `main` before requesting review): `3ef17f35af37763917a1e58bd10cf6fec3766600` (repository `main` at `dcc0aac`)
-- Screens or messages changed: new language, the complete catalog (217 files, 6,222 messages). Only `translations/sl/*_sl.arb` is added; nothing in `source/`, `metadata/`, `.github/` or `CREDITS.md`.
+- English source revision (sync with current `main` before requesting review): `2f9dc11c87a0f7f7134cf1900da467b25a4c85a1` (repository `main` at `fc57f69`)
+- Screens or messages changed: new language, the complete catalog (217 files, 6,261 messages). Only `translations/sl/*_sl.arb` is added; nothing in `source/`, `metadata/`, `.github/` or `CREDITS.md`.
 - Fluency and regional variant: native Slovenian speaker; standard Slovenian, no regional variant.
 - Other people who contributed wording, if any: none.
 - AI or machine translation assistance, if used (product, account type, terms link and scope): Claude by Anthropic, used through Claude Code. Account type: personal Claude Max subscription. Terms: Anthropic Consumer Terms, https://www.anthropic.com/legal/consumer-terms. Scope: Claude drafted the translations from the English source, its context notes and a Slovenian glossary that I approved, and ran a second review pass. I made the terminology decisions and reviewed every message for meaning, grammar and consistency.

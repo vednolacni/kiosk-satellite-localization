@@ -190,6 +190,7 @@ settings_media_player_sendspin	mediaSendspinPairingTokenStored	drugo	ime ukaza v
 settings_menu	settingsGroupKiosk	drugo	enako angleščini; »kiosk« je tudi slovenska beseda
 settings_menu	settingsMenuMediaPlayerSummary	drugo	enako angleščini; samo imena izdelkov
 settings_navigation	compassHomeDashboard	drugo	enako angleščini; ime izdelka
+settings_navigation	nativeDashboardsAlarmSkipped	placeholder v sklonu	{day} je »Danes«, »Jutri« ali dan v tednu, zato oznaka z dvopičjem
 settings_navigation	nativeDashboardsCalendarAgenda	negotovo	agenda = razpored (kot v koledarjih); dnevi navzdol z dogodki
 settings_navigation	nativeDashboardsCodeMissingKey	placeholder v sklonu	{keys} je lahko več ključev, ločenih s poševnico (zadošča eden); dvopičje se izogne sklanjanju
 settings_navigation	nativeDashboardsConditionKiosk	drugo	enako angleščini; »kiosk« je tudi slovenski izraz
